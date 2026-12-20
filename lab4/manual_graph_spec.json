@@ -1,0 +1,28 @@
+{
+  "dataset": "UCI Nursery, 76",
+  "decision": "Graph specified from variable meanings and UCI description before empirical correlations or fitting.",
+  "nodes": ["parents", "has_nurs", "form", "children", "housing", "finance", "social", "health", "class"],
+  "edges": [
+    ["parents", "finance"],
+    ["finance", "housing"],
+    ["form", "children"],
+    ["parents", "class"],
+    ["has_nurs", "class"],
+    ["children", "class"],
+    ["housing", "class"],
+    ["social", "class"],
+    ["health", "class"]
+  ],
+  "reasons": [
+    "parents -> finance: the parents' occupational situation is assumed to affect family finances.",
+    "finance -> housing: family financial resources are assumed to affect housing conditions.",
+    "form -> children: family structure is assumed to affect the distribution of the recorded number of children.",
+    "parents -> class: the parents' situation is one of the inputs in the nursery application evaluation model.",
+    "has_nurs -> class: the existing nursery arrangement changes the assessed need for a nursery place.",
+    "children -> class: the number of children changes the family burden considered by the application policy.",
+    "housing -> class: housing conditions contribute to the assessment of family need.",
+    "social -> class: social conditions contribute to the prioritization policy.",
+    "health -> class: health conditions affect the suitability and priority of the application."
+  ],
+  "note": "These are modeling assumptions; the first three socioeconomic edges may be unsupported in this synthetic full-factorial decision table. No causal effect is established."
+}

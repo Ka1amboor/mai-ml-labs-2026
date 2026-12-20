@@ -1,0 +1,19 @@
+# Python 3.10+; verified with Python 3.12.12. Discrete models use NumPy backend.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+joblib==1.4.2
+threadpoolctl==3.6.0
+pgmpy==1.0.0
+networkx==3.4.2
+statsmodels==0.14.4
+opt_einsum==3.4.0
+torch==2.6.0
+pyro-ppl==1.9.2
+ipykernel==6.29.5
+ipython==8.36.0
+nbformat==5.10.4
+nbclient==0.10.2
+jupyterlab==4.4.3
